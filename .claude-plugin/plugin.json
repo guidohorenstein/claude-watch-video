@@ -1,0 +1,12 @@
+{
+  "name": "watch-video",
+  "version": "1.0.0",
+  "description": "Let Claude watch videos: local files, YouTube and social links are analyzed by Google Gemini (real frames + audio) and reported back with timelines, transcripts, presets and key frames.",
+  "author": {
+    "name": "Guido Horenstein"
+  },
+  "homepage": "https://github.com/guidohorenstein/claude-watch-video",
+  "repository": "https://github.com/guidohorenstein/claude-watch-video",
+  "license": "MIT",
+  "keywords": ["video", "gemini", "youtube", "transcript", "multimodal", "screen-recording", "ux"]
+}

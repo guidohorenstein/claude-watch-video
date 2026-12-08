@@ -1,0 +1,17 @@
+# Nunca subir claves
+.env
+.env.*
+config.json
+*.key
+
+# Videos y salidas de prueba
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+output*.md
+
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "name": "watch-video",
+  "version": "1.0.0",
+  "description": "Claude Code skill that lets Claude watch videos through Google Gemini: local files, YouTube and social links, with presets, caching and frame extraction.",
+  "type": "module",
+  "bin": {
+    "watch-video": "skills/watch-video/scripts/watch-video.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/unit.test.mjs tests/cli.test.mjs",
+    "doctor": "node skills/watch-video/scripts/watch-video.mjs --doctor",
+    "setup": "node skills/watch-video/scripts/watch-video.mjs --setup"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": ["claude", "claude-code", "skill", "plugin", "gemini", "video", "video-understanding", "ai"],
+  "license": "MIT"
+}

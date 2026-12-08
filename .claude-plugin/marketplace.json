@@ -1,0 +1,13 @@
+{
+  "name": "watch-video",
+  "owner": {
+    "name": "Guido Horenstein"
+  },
+  "plugins": [
+    {
+      "name": "watch-video",
+      "source": "./",
+      "description": "Let Claude watch videos through Google Gemini."
+    }
+  ]
+}
